@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart School ID Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>!
+    <main class="app-shell">
+        <header class="brand">
+            <div class="cap">🎓</div>
+            <div>
+                <p class="eyebrow">SMART SCHOOL</p>
+                <h1>Smart School ID Generator</h1>
+            </div>
+        </header>
+
+        <section class="form-panel">
+            <div class="panel-title"><span>♟</span> Student Information</div>
+            <form id="studentForm">
+                <div class="form-grid">
+                    <label for="name">Full Name:</label>
+                    <input id="name" name="name" type="text" placeholder="Enter student's full name" required>
+
+                    <label for="admission">Admission No.:</label>
+                    <input id="admission" name="admission" type="text" placeholder="e.g. STU-2025-1047" required>
+
+                    <label for="student_class">Class:</label>
+                    <select id="student_class" name="student_class" required>
+                        <option value="">Select class</option>
+                        <option>Class 7</option>
+                        <option>Class 8</option>
+                        <option>Class 9</option>
+                        <option selected>Class 10</option>
+                        <option>Class 11</option>
+                        <option>Class 12</option>
+                    </select>
+
+                    <label for="academic_year">Academic Year:</label>
+                    <input id="academic_year" name="academic_year" type="text" value="2025 - 2026" required>
+
+                    <label for="photo">Photo:</label>
+                    <div class="upload-wrap">
+                        <div class="photo-preview" id="photoPreview">👤</div>
+                        <label class="upload-button" for="photo"><span>☁</span><strong>Upload<br>Photo</strong></label>
+                        <input id="photo" name="photo" type="file" accept="image/png,image/jpeg,image/webp" required>
+                    </div>
+                </div>
+                <button class="generate-button" type="submit">✦ &nbsp; Generate ID</button>
+                <p class="hint">Use a clear passport-style student photograph.</p>
+            </form>
+        </section>
+
+        <section class="preview-panel">
+            <div class="preview-heading">ID CARD PREVIEW</div>
+            <div class="id-card">
+                <div class="school-banner">
+                    <div class="crest">✦</div>
+                    <div>
+                        <h2>Bright Future</h2>
+                        <h3>Public School</h3>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-photo" id="cardPhoto">👤</div>
+                    <div class="student-details">
+                        <h2 id="previewName">Alex Johnson</h2>
+                        <div class="admission-pill" id="previewAdmission">STU-2025-1047</div>
+                        <p><b>Class:</b> <span id="previewClass">Class 10</span></p>
+                        <p><b>Academic Year:</b><br><span id="previewYear">2025 - 2026</span></p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="qr-placeholder">▦<small>QR CODE</small></div>
+                    <div class="signature"><span>Principal</span><small>PRINCIPAL</small></div>
+                </div>
+            </div>
+            <div id="result" class="result" aria-live="polite"></div>
+            <a id="downloadLink" class="download-button" hidden download="student-id-card.png">↓ Download ID Card</a>
+        </section>
+        <footer>© 2026 Bright Future Public School · Smart Student Identity System</footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

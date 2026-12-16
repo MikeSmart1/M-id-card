@@ -1,0 +1,437 @@
+* {
+    box-sizing: border-box
+}
+
+:root {
+    --navy: #061f67;
+    --blue: #0875e8;
+    --yellow: #ffd400;
+    --ink: #10234d
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background: radial-gradient(circle at 50% 0, #174fae 0, #071b55 45%, #020b2c 100%);
+    padding: 28px 16px
+}
+
+.app-shell {
+    width: min(760px, 100%);
+    margin: auto
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 0 0 22px;
+    padding: 10px 4px
+}
+
+.cap {
+    font-size: 44px;
+    filter: drop-shadow(0 3px 3px #0008)
+}
+
+.eyebrow {
+    margin: 0;
+    color: #ffe45b;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold
+}
+
+h1 {
+    font-size: clamp(22px, 4vw, 32px);
+    margin: 4px 0 0;
+    text-shadow: 0 2px 3px #0008
+}
+
+.form-panel,
+.preview-panel {
+    border: 1px solid #64b5ff;
+    border-radius: 22px;
+    background: linear-gradient(145deg, #0d4ca8, #06286f 70%);
+    box-shadow: 0 12px 30px #0006;
+    padding: 22px;
+    margin-bottom: 22px
+}
+
+.panel-title {
+    font-size: 19px;
+    font-weight: bold;
+    border-bottom: 1px solid #ffffff35;
+    padding-bottom: 15px;
+    margin-bottom: 20px
+}
+
+.panel-title span {
+    margin-right: 10px
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 145px 1fr;
+    gap: 13px 15px;
+    align-items: center
+}
+
+.form-grid>label {
+    font-weight: bold;
+    font-size: 14px
+}
+
+input[type=text],
+select {
+    width: 100%;
+    height: 43px;
+    border: 1px solid #b8d9ff;
+    border-radius: 10px;
+    background: #f9fbff;
+    color: #17294d;
+    padding: 0 13px;
+    font-size: 15px;
+    outline: none
+}
+
+input:focus,
+select:focus {
+    border: 2px solid var(--yellow);
+    box-shadow: 0 0 0 3px #ffd40030
+}
+
+.upload-wrap {
+    display: flex;
+    gap: 12px;
+    align-items: center
+}
+
+.photo-preview {
+    width: 94px;
+    height: 112px;
+    border: 2px solid #a7d5ff;
+    border-radius: 13px;
+    background: #dcecff;
+    color: #173b7c;
+    display: grid;
+    place-items: center;
+    font-size: 42px;
+    overflow: hidden
+}
+
+.photo-preview img,
+.card-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.upload-button {
+    height: 85px;
+    min-width: 110px;
+    border-radius: 12px;
+    background: linear-gradient(#159cff, #0064d8);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 5px 12px #001b4e88
+}
+
+.upload-button span {
+    font-size: 26px
+}
+
+.upload-button strong {
+    font-size: 13px;
+    line-height: 1.25
+}
+
+input[type=file] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0)
+}
+
+.generate-button {
+    display: block;
+    width: min(330px, 100%);
+    margin: 24px auto 8px;
+    padding: 15px;
+    border: 0;
+    border-radius: 30px;
+    background: linear-gradient(180deg, #ffe84a, #ffc400);
+    color: #14234b;
+    font-weight: 800;
+    font-size: 17px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px #00194f88
+}
+
+.generate-button:hover {
+    filter: brightness(1.06);
+    transform: translateY(-1px)
+}
+
+.generate-button:disabled {
+    opacity: .65;
+    cursor: wait
+}
+
+.hint {
+    text-align: center;
+    color: #c9e1ff;
+    font-size: 12px;
+    margin: 10px 0 0
+}
+
+.preview-heading {
+    text-align: center;
+    color: #ffe45b;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin: 0 0 14px
+}
+
+.id-card {
+    max-width: 570px;
+    margin: auto;
+    background: #fff;
+    color: var(--ink);
+    border: 5px solid #f7c900;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 9px 24px #00143d99
+}
+
+.school-banner {
+    min-height: 116px;
+    background: linear-gradient(110deg, #061e66, #0752b6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    color: #fff;
+    border-bottom: 8px solid var(--yellow);
+    padding: 15px
+}
+
+.crest {
+    width: 70px;
+    height: 70px;
+    border: 4px solid #ffda18;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: #ffda18;
+    font-size: 38px
+}
+
+.school-banner h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin: 0
+}
+
+.school-banner h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    margin: 3px 0 0
+}
+
+.card-content {
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    gap: 18px;
+    padding: 22px 20px 10px;
+    align-items: center
+}
+
+.card-photo {
+    width: 165px;
+    height: 180px;
+    border: 3px solid #1c5ab5;
+    border-radius: 12px;
+    background: #e3efff;
+    display: grid;
+    place-items: center;
+    font-size: 50px;
+    overflow: hidden
+}
+
+.student-details h2 {
+    font-size: 24px;
+    margin: 0 0 10px;
+    color: #071f66;
+    overflow-wrap: anywhere
+}
+
+.admission-pill {
+    display: inline-block;
+    background: #ffd400;
+    border-radius: 20px;
+    padding: 9px 15px;
+    font-weight: bold;
+    margin-bottom: 13px;
+    font-size: 15px
+}
+
+.student-details p {
+    font-size: 15px;
+    line-height: 1.55;
+    margin: 6px 0
+}
+
+.student-details p b {
+    font-weight: 800
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    padding: 0 22px 17px
+}
+
+.qr-placeholder {
+    width: 76px;
+    height: 76px;
+    border: 4px solid #111;
+    display: grid;
+    place-items: center;
+    font-size: 54px;
+    line-height: 1
+}
+
+.qr-placeholder small {
+    font-size: 8px;
+    letter-spacing: 1px
+}
+
+.signature {
+    width: 125px;
+    text-align: center;
+    border-bottom: 1px solid #222;
+    padding-bottom: 4px;
+    font-family: cursive;
+    font-size: 23px
+}
+
+.signature small {
+    display: block;
+    font-family: Arial;
+    font-size: 10px;
+    font-weight: bold;
+    margin-top: 5px
+}
+
+.result {
+    text-align: center;
+    font-weight: bold;
+    margin: 14px 0 0;
+    min-height: 20px
+}
+
+.result.success {
+    color: #9cff9c
+}
+
+.result.error {
+    color: #ffb3b3
+}
+
+.download-button {
+    display: block;
+    width: max-content;
+    max-width: 100%;
+    margin: 12px auto 0;
+    background: #13a65a;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-weight: bold
+}
+
+footer {
+    text-align: center;
+    color: #b8d1ff;
+    font-size: 11px;
+    padding: 5px 0 20px
+}
+
+@media(max-width:520px) {
+    body {
+        padding: 14px 10px
+    }
+
+    .form-panel,
+    .preview-panel {
+        padding: 16px
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 7px
+    }
+
+    .form-grid>label {
+        margin-top: 7px
+    }
+
+    .card-content {
+        grid-template-columns: 118px 1fr;
+        gap: 12px;
+        padding: 15px 12px 8px
+    }
+
+    .card-photo {
+        width: 115px;
+        height: 145px
+    }
+
+    .student-details h2 {
+        font-size: 18px
+    }
+
+    .admission-pill {
+        font-size: 11px;
+        padding: 7px 9px
+    }
+
+    .student-details p {
+        font-size: 12px
+    }
+
+    .school-banner {
+        min-height: 90px;
+        gap: 10px
+    }
+
+    .school-banner h2 {
+        font-size: 21px
+    }
+
+    .school-banner h3 {
+        font-size: 17px
+    }
+
+    .crest {
+        width: 55px;
+        height: 55px;
+        font-size: 28px
+    }
+
+    .card-footer {
+        padding: 0 15px 12px
+    }
+}
